@@ -1,0 +1,7 @@
+Scrapy
+python-dotenv
+openpyxl
+tqdm
+scrapy-tls-client
+scrapy-rotating-proxies @ git+https://github.com/ruvn-1fgas/scrapy-rotating-proxies.git@99f989388a43ec5fbb15468266dbd76f871a70f8
+scrapy-lokilog
